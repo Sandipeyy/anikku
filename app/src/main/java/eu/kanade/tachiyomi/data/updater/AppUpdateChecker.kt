@@ -97,9 +97,9 @@ val GITHUB_REPO: String by lazy { getGithubRepo() }
 
 fun getGithubRepo(peekIntoPreview: Boolean = false): String =
     if (isPreviewBuildType || peekIntoPreview) {
-        "komikku-app/anikku-preview"
+        "Sandipeyy/anikku"
     } else {
-        "komikku-app/anikku"
+        "Sandipeyy/anikku"
     }
 
 val RELEASE_TAG: String by lazy { getReleaseTag() }
